@@ -1,0 +1,14 @@
+diff --git a/server/src/exams.ts b/server/src/exams.ts
+index d935ffe..93254ef 100644
+--- a/server/src/exams.ts
++++ b/server/src/exams.ts
+@@ -51,8 +51,7 @@ export class Exams {
+   async start(exam: string, student: string): Promise<Attempt | null> {
+     await this.#db.query(
+       `INSERT INTO attempts (exam_id, student)
+-       SELECT id, $2 FROM exams WHERE id = $1 AND closes_at > now()
+-       ON CONFLICT (exam_id, student) DO NOTHING`,
++       SELECT id, $2 FROM exams WHERE id = $1 AND closes_at > now()`,
+       [exam, student],
+     );
+     const [attempt] = await this.#db.query<Attempt>(

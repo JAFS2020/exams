@@ -1,0 +1,17 @@
+{
+  "model": "all-MiniLM-L6-v2, 8 bits",
+  "meaning": {
+    "minimum": 0.72,
+    "copies": 12,
+    "found": 12,
+    "honestPairs": 100,
+    "falseAlarms": 1
+  },
+  "words": {
+    "minimum": 0.25,
+    "copies": 12,
+    "found": 9,
+    "honestPairs": 100,
+    "falseAlarms": 0
+  }
+}

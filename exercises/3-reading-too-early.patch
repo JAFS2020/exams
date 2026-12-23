@@ -1,0 +1,13 @@
+diff --git a/server/src/exams.ts b/server/src/exams.ts
+index d935ffe..36ee96e 100644
+--- a/server/src/exams.ts
++++ b/server/src/exams.ts
+@@ -118,7 +118,7 @@ export class Exams {
+       }>(
+         `SELECT n.attempt_id AS attempt, n.question, n.text, n.revision
+          FROM answers AS n JOIN attempts AS a ON a.id = n.attempt_id
+-         WHERE n.exam_id = $1 AND n.meaning IS NULL AND n.text <> '' AND a.submitted_at IS NOT NULL
++         WHERE n.exam_id = $1 AND n.meaning IS NULL AND n.text <> ''
+          ORDER BY n.attempt_id, n.question LIMIT $2`,
+         [exam, READ_AT_ONCE],
+       );

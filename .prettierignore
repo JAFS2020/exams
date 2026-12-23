@@ -1,0 +1,7 @@
+node_modules/
+dist/
+test-results/
+package-lock.json
+web/public/
+docs/api/openapi.json
+ai/results.json

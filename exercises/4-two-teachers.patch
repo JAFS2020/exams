@@ -1,0 +1,13 @@
+diff --git a/server/src/exams.ts b/server/src/exams.ts
+index d935ffe..f2e27c1 100644
+--- a/server/src/exams.ts
++++ b/server/src/exams.ts
+@@ -169,7 +169,7 @@ export class Exams {
+   async decide(id: string, decision: Decision, teacher: string): Promise<boolean> {
+     const closed = await this.#db.query(
+       `UPDATE cases SET decision = $2, decided_by = $3, decided_at = now()
+-       WHERE id = $1 AND decision IS NULL RETURNING id`,
++       WHERE id = $1 RETURNING id`,
+       [id, decision, teacher],
+     );
+     return closed.length === 1;

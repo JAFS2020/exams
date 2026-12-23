@@ -1,0 +1,229 @@
+{
+  "about": "Written for this project with the help of an AI. No real student. `copies` says which answer (by position) each one was taken from.",
+  "questions": [
+    {
+      "set": "tune",
+      "text": "Why do we see lightning before we hear thunder?",
+      "answers": [
+        "Light travels much faster than sound, so the flash reaches us almost at once and the noise takes a few seconds.",
+        "Because sound is slow. It moves about 340 metres each second in air, while light is nearly instant.",
+        "Both start at the same moment in the cloud, but our eyes get the signal first since light has a huge speed.",
+        "The flash arrives first. If you count the seconds until the boom and divide by three you know the distance in kilometres.",
+        "Thunder is made by hot air that expands. That wave needs time to cross the air and the light does not."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "reworded",
+          "text": "Since light moves a lot quicker than sound, we notice the flash nearly immediately, but the noise needs several seconds."
+        },
+        {
+          "of": 3,
+          "kind": "reworded",
+          "text": "We get the flash first. Count how many seconds pass before the boom, divide them by three, and that tells you how many kilometres away it is."
+        },
+        {
+          "of": 4,
+          "kind": "edited",
+          "text": "Thunder is made by hot air which expands. This wave needs time to cross the air and light does not."
+        }
+      ]
+    },
+    {
+      "set": "tune",
+      "text": "What is a database index and what does it cost?",
+      "answers": [
+        "An index is like the index of a book. It finds rows without reading the whole table, but it uses disk space and makes inserts slower.",
+        "It is a sorted copy of some columns, usually a tree. Reads get faster and every write has more work to do.",
+        "A structure that helps the engine to search. You pay for it with storage and with slower updates.",
+        "Without it the database scans everything. With it, it jumps to the right place. Too many of them hurt when you save data.",
+        "It speeds up queries that filter by a column. The price is memory, and you have to choose which columns deserve it."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "reworded",
+          "text": "Think of the index at the end of a book: it locates rows without going through the entire table, though it takes up disk and slows down inserts."
+        },
+        {
+          "of": 1,
+          "kind": "edited",
+          "text": "It is an ordered copy of some columns, normally a tree. Reads are faster and each write has more work to do."
+        },
+        {
+          "of": 3,
+          "kind": "reworded",
+          "text": "If there is none, the database reads everything. If there is one, it goes straight to the right spot. Having too many is painful when saving data."
+        }
+      ]
+    },
+    {
+      "set": "tune",
+      "text": "Why did the Roman Empire build so many roads?",
+      "answers": [
+        "Mainly to move the army quickly from one border to another when there was trouble.",
+        "Roads let them trade wine, oil and grain between the provinces, and that brought taxes.",
+        "To control the land. Messengers could carry orders from Rome and news came back in days.",
+        "They joined the cities so that soldiers, merchants and letters could travel in any season, even with rain.",
+        "It was a way to show power. A straight stone road told the people who was in charge."
+      ],
+      "copies": [
+        {
+          "of": 1,
+          "kind": "reworded",
+          "text": "Thanks to the roads the provinces could exchange oil, grain and wine, which gave Rome money from taxes."
+        },
+        {
+          "of": 2,
+          "kind": "edited",
+          "text": "To control the land. Messengers were able to carry orders from Rome, and the news came back in days."
+        },
+        {
+          "of": 4,
+          "kind": "reworded",
+          "text": "They wanted to display their power. When people saw a straight road of stone, they knew who ruled."
+        }
+      ]
+    },
+    {
+      "set": "tune",
+      "text": "How do vaccines protect us?",
+      "answers": [
+        "They show the body a harmless piece of the germ, so it learns to make antibodies before the real one comes.",
+        "A vaccine trains the immune system. Memory cells stay for years and answer fast if we are infected.",
+        "They do not cure. They prepare our defences, and when many people have them the illness stops spreading.",
+        "It is like a fire drill for the body. The defences practise with something weak and know what to do later.",
+        "By giving a small or dead form of the virus. We may have some fever because the body is working."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "edited",
+          "text": "They show our body a harmless part of the germ so it learns how to make antibodies before the real one arrives."
+        },
+        {
+          "of": 3,
+          "kind": "reworded",
+          "text": "Imagine the body doing a fire drill: its defences rehearse with a weak thing and later they already know how to react."
+        },
+        {
+          "of": 2,
+          "kind": "reworded",
+          "text": "Vaccines are not a cure. They get the defences ready, and if lots of people take them the disease can no longer spread."
+        }
+      ]
+    },
+    {
+      "set": "test",
+      "text": "Why is the sky blue?",
+      "answers": [
+        "Sunlight has all the colours. The air scatters blue more than red because its waves are shorter, so blue comes from everywhere.",
+        "Small molecules in the atmosphere bounce the short waves around. We look up and that is the light that reaches us.",
+        "It is not a reflection of the sea. It is the gas of the air spreading blue light in every direction.",
+        "Because of scattering. At sunset the light crosses more air, the blue is lost on the way and we see orange.",
+        "Violet spreads even more than blue, but our eyes are not very sensitive to it, so the sky looks blue."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "reworded",
+          "text": "The light of the sun contains every colour. As blue has shorter waves, the air spreads it more than red, and we receive blue from all sides."
+        },
+        {
+          "of": 3,
+          "kind": "edited",
+          "text": "Because of the scattering. During sunset the light goes through more air, blue is lost on the way and we see orange."
+        },
+        {
+          "of": 4,
+          "kind": "reworded",
+          "text": "Actually violet is scattered more than blue. However, human eyes hardly notice it, and that is why we see a blue sky."
+        }
+      ]
+    },
+    {
+      "set": "test",
+      "text": "What is the difference between a process and a thread?",
+      "answers": [
+        "A process has its own memory. Threads live inside a process and share that memory, so they are lighter.",
+        "Processes are isolated: if one crashes the others go on. A thread that fails can take down the whole program.",
+        "You start a thread when you want to do two things at once in the same program, for example load data and keep the screen alive.",
+        "Threads need locks because they touch the same variables. Processes talk with messages or files.",
+        "Creating a process is expensive for the system. Creating a thread is cheap, and switching between threads too."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "edited",
+          "text": "A process has its own memory. The threads live inside of a process and they share the memory, so they are lighter."
+        },
+        {
+          "of": 1,
+          "kind": "reworded",
+          "text": "When a process breaks, the rest keep working because they are separated. If a thread breaks, the entire program may fall."
+        },
+        {
+          "of": 3,
+          "kind": "reworded",
+          "text": "Since threads use the same variables they require locks, while processes communicate through files or messages."
+        }
+      ]
+    },
+    {
+      "set": "test",
+      "text": "Why do we have leap years?",
+      "answers": [
+        "The Earth takes 365 days and almost 6 hours to go around the Sun. Every four years those hours make one more day.",
+        "Without them the calendar would slip and after some centuries Christmas in the north would be in summer.",
+        "To keep the seasons in the same months. The year of the calendar is a bit shorter than the real one.",
+        "Because a quarter of a day is left over each year. Years that end in 00 are an exception unless they divide by 400.",
+        "Julius Caesar added the day, and later the Pope corrected the rule because it was adding too many."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "reworded",
+          "text": "Our planet needs 365 days plus nearly six hours to complete its trip around the Sun, and after four years the extra hours add up to a day."
+        },
+        {
+          "of": 1,
+          "kind": "reworded",
+          "text": "If we did not have them, the calendar would move little by little, and in a few hundred years northern countries would celebrate Christmas in summer."
+        },
+        {
+          "of": 4,
+          "kind": "edited",
+          "text": "Julius Caesar added this day and later a Pope corrected the rule, because it added too many."
+        }
+      ]
+    },
+    {
+      "set": "test",
+      "text": "What happens when you type an address in the browser?",
+      "answers": [
+        "First DNS turns the name into an IP. Then the browser opens a connection, asks for the page and draws the HTML.",
+        "It checks its cache. If the page is not there it sends a GET request and the server answers with a code like 200 or 404.",
+        "There is a TLS handshake so nobody can read the traffic. After that the content travels encrypted.",
+        "The browser downloads the HTML and finds more files in it, like styles, scripts and images, and asks for each one.",
+        "The request goes through many routers until it finds the server, maybe on another continent, in less than a second."
+      ],
+      "copies": [
+        {
+          "of": 0,
+          "kind": "edited",
+          "text": "First, the DNS turns the name into an IP. Then the browser opens the connection, asks for a page and draws the HTML."
+        },
+        {
+          "of": 3,
+          "kind": "reworded",
+          "text": "Once it has the HTML, the browser discovers that it needs other files, such as images, scripts and styles, and it requests them one by one."
+        },
+        {
+          "of": 4,
+          "kind": "reworded",
+          "text": "The message jumps between lots of routers to reach the server, which can be on a different continent, and all this takes under one second."
+        }
+      ]
+    }
+  ]
+}

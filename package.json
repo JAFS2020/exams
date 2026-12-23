@@ -1,0 +1,46 @@
+{
+  "name": "exams",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "start": "node server/src/main.ts",
+    "test": "vitest run",
+    "evaluate": "node ai/src/evaluate.ts",
+    "openapi": "node server/src/write-openapi.ts",
+    "lint": "tsc --noEmit && eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "dev": "npm run dev -w web",
+    "build": "tsc --noEmit -p web && npm run build -w web",
+    "e2e": "npm run e2e -w web",
+    "lighthouse": "npm run lighthouse -w web"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.13",
+    "@hono/zod-openapi": "1.6.5",
+    "@huggingface/transformers": "4.3.2",
+    "hono": "5.0.5",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@electric-sql/pglite-pgvector": "0.2.0",
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

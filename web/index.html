@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fool the AI | Jose Fretel</title>
+    <meta
+      name="description"
+      content="Copy an answer, change the words and see if the AI notices. A real model and a real PostgreSQL, inside your browser."
+    />
+    <meta name="theme-color" content="#1b3fc4" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="root">
+      <main class="page">
+        <h1>Copy the answer. Change the words.</h1>
+        <p class="lead">The AI will still notice. Try to fool it.</p>
+      </main>
+    </div>
+    <noscript>This page needs JavaScript. The code is at github.com/JAFS2020/exams</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
