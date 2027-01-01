@@ -21,6 +21,6 @@
     "@vitejs/plugin-react": "6.4.0",
     "lighthouse": "13.9.1",
     "sirv-cli": "3.0.1",
-    "vite": "8.4.5"
+    "vite": "8.4.6"
   }
 }
